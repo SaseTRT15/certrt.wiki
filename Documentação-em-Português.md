@@ -28,8 +28,8 @@ Ao adicionar um certificado ao seu curso, você pode customizar seu conteúdo e 
 
 É possível customizar o verso do certificado na aba Opções de Texto, em Editar Configurações. Há um editor de texto simples com o conteúdo do verso do certificado:
 
-![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certrt_back.png)
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/verso_certificado.png)
 
 Ainda em Opções de Texto, é possível selecionar opções para imprimir carga horária, professores, e resultados do curso:
 
-![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certrt_resources.png)
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/opcoes_verso.png)
