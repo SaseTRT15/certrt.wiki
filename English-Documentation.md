@@ -31,11 +31,11 @@ You can customize the backpage in the **Text options** tab, in settings of each 
 
 Also under the **Text options** tab, you can choose to print the subjects of the course, their teachers and workload:
 
-![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/opcoes_verso_en.png)
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/opcoes_verso_en2.png)
 
 
 ##New layout(TRT)##
 This is an example of the new layout(TRT), which is included in the plugin package:
 
 
-![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certificado_en2.png)
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certificado_en3.png)
