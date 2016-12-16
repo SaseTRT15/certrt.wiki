@@ -37,4 +37,4 @@ Ainda em Opções de Texto, é possível selecionar opções para imprimir carga
 ##Novo Layout(TRT)##
 Esse é um exemplo do novo layout incluso no pacote do plugin:
 
-![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certificado.png)
+![](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1760/certificado2.png)
